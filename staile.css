@@ -1,0 +1,54 @@
+header {
+  background: #203659;
+  color: white;
+  padding: 20px;
+  
+  display: flex;
+}
+
+.rrr{
+  border-radius: 100px;
+  
+}
+
+.rrrr{
+    border-radius: 100px;
+  padding: 5px;
+  height: 90px;
+    
+}
+.r{
+    border-radius: 100px;
+    
+}
+.rr{
+  border-radius: 100px;
+  
+  
+  
+}
+footer{
+    background: #203659;
+  color: white;
+  text-align: center;
+  padding: 50px;
+  margin-top: 20px;
+}
+.rt{
+  background: #e4ed9c;
+  color: rgb(1, 0, 0);
+  text-align: center;
+  padding: 50px;
+  margin-top: 20px;
+ 
+}
+
+ul{
+  list-style: none;
+  
+}
+.img {
+  display:flex;
+}
+
+  
